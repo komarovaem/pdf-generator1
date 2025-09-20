@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Шаблон товара</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .product { border: 1px solid #ddd; padding: 12px; margin-bottom: 10px; border-radius: 6px; }
+    .title { font-weight: bold; font-size: 1.1rem; margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <div class="product">
+    <div class="title">{{ product }}</div>
+    <div>Цена: {{ price }} USD</div>
+    <div>Количество: {{ qty }}</div>
+  </div>
+</body>
+</html>
